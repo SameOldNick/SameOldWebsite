@@ -34,7 +34,7 @@
         "spatie/laravel-sitemap": "^8.2",
         "spatie/url": "^2.2",
         "spomky-labs/otphp": "^11.2",
-        "starkbank/ecdsa": "^2.1",
+        "starkbank/ecdsa": "^3.0",
         "symfony/process": "^8.1",
         "thecodingmachine/safe": "^3.0",
         "verifiedjoseph/ntfy-php-library": "^4.7"
